@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="./styles/about.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="floating-nav">
+        <a href="./index.html"><i class="fa-solid fa-house"></i></a>
+        <a href="./about.html"><i class="fa-solid fa-user"></i></a>
+        <a href="./project.html"><i class="fa-solid fa-folder"></i></a>
+        <a href="./hobbies.html"><i class="fa-solid fa-heart"></i></a>
+        <a href="./roadmap.html"><i class="fa-solid fa-road"></i></a>
+    </nav>
+
+    <section class="about-page">
+
+        <h1>About Me</h1>
+
+        <p class="about-text">
+            I am Likith K Gowda, a Software Engineer passionate about Web Development,
+            Python Programming and building modern responsive applications.
+            I enjoy learning new technologies and solving real-world problems.
+        </p>
+
+        <h2>Skills</h2>
+
+        <div class="skills-icons">
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+
+                    <div class="flip-card-front">
+                        <i class="fab fa-html5"></i>
+                        <h4>HTML</h4>
+                    </div>
+
+                    <div class="flip-card-back">
+                        <h4>HTML</h4>
+                        <p>
+                            Built semantic web pages, forms,
+                            tables and responsive layouts.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+
+                    <div class="flip-card-front">
+                        <i class="fab fa-css3-alt"></i>
+                        <h4>CSS</h4>
+                    </div>
+
+                    <div class="flip-card-back">
+                        <h4>CSS</h4>
+                        <p>
+                            Learned Flexbox, Grid,
+                            animations and responsive design.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+
+                    <div class="flip-card-front">
+                        <i class="fab fa-js"></i>
+                        <h4>JavaScript</h4>
+                    </div>
+
+                    <div class="flip-card-back">
+                        <h4>JavaScript</h4>
+                        <p>
+                            Developed interactive websites using
+                            DOM manipulation and events.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+
+                    <div class="flip-card-front">
+                        <i class="fab fa-python"></i>
+                        <h4>Python</h4>
+                    </div>
+
+                    <div class="flip-card-back">
+                        <h4>Python</h4>
+                        <p>
+                            Worked with OOP concepts,
+                            automation and problem solving.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+
+                    <div class="flip-card-front">
+                        <i class="fab fa-github"></i>
+                        <h4>GitHub</h4>
+                    </div>
+
+                    <div class="flip-card-back">
+                        <h4>GitHub</h4>
+                        <p>
+                            Learned repositories, commits,
+                            branches and version control.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="resume-section">
+            <a href="./assests/pdf/Likith_KGowda_Resume_V1.pdf" download class="resume-btn">
+                <i class="fa-solid fa-download"></i>
+                Download Resume
+            </a>
+        </div>
+
+    </section>
+
+    <script>
+        document.querySelectorAll(".flip-card").forEach(card => {
+            card.addEventListener("click", () => {
+                card.classList.toggle("active");
+            });
+        });
+      
+
+    </script>
+
+</body>
+
+</html>
