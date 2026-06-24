@@ -1,0 +1,203 @@
+.about-page{
+    min-height:100vh;
+    padding:140px 8% 60px;
+    text-align:center;
+    animation:fadeUp 1s ease;
+}
+
+.about-page h1{
+    font-size:3.5rem;
+    margin-bottom:20px;
+    color:#ff7a00;
+}
+
+.about-text{
+    max-width:800px;
+    margin:0 auto 50px;
+    line-height:1.9;
+    font-size:1.1rem;
+    color:#d1d5db;
+}
+
+.about-page h2{
+    font-size:2rem;
+    margin-bottom:35px;
+}
+
+/* =========================
+   SKILLS GRID
+========================= */
+
+.skills-icons{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* =========================
+   FLIP CARD
+========================= */
+
+.flip-card{
+    height:260px;
+    perspective:1000px;
+    cursor:pointer;
+}
+
+.flip-card-inner{
+    position:relative;
+    width:100%;
+    height:100%;
+    transition:transform .8s;
+    transform-style:preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner,
+.flip-card.active .flip-card-inner{
+    transform:rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:20px;
+    backface-visibility:hidden;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+}
+
+/* Front */
+
+.flip-card-front{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+.flip-card-front:hover{
+    transform:translateY(-8px);
+}
+
+.flip-card-front i{
+    font-size:4rem;
+    margin-bottom:15px;
+    color:#ff7a00;
+}
+
+.flip-card-front h4{
+    font-size:1.3rem;
+}
+
+/* Back */
+
+.flip-card-back{
+    background:linear-gradient(135deg,#ff7a00,#ff9500);
+    color:#fff;
+    transform:rotateY(180deg);
+}
+
+.flip-card-back h4{
+    margin-bottom:15px;
+    font-size:1.4rem;
+}
+
+.flip-card-back p{
+    line-height:1.7;
+}
+
+/* =========================
+   RESUME BUTTON
+========================= */
+
+.resume-section{
+    margin-top:60px;
+}
+
+.resume-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:15px 35px;
+    background:#ff7a00;
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(255,122,0,.3);
+}
+
+.resume-btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(255,122,0,.5);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .about-page{
+        padding:120px 20px 50px;
+    }
+
+    .about-page h1{
+        font-size:2.5rem;
+    }
+
+    .about-text{
+        font-size:1rem;
+    }
+
+    .skills-icons{
+        grid-template-columns:1fr;
+    }
+
+    .flip-card{
+        height:230px;
+    }
+}
+
+@media(max-width:480px){
+
+    .about-page h1{
+        font-size:2rem;
+    }
+
+    .about-page h2{
+        font-size:1.5rem;
+    }
+
+    .flip-card-front i{
+        font-size:3rem;
+    }
+
+    .resume-btn{
+        width:100%;
+        justify-content:center;
+    }
+}
