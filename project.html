@@ -1,23 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experience</title>
-
-    <link rel="stylesheet" href="styles/style.css">
+    <title>Projects & Experience</title>
+    <link rel="stylesheet" href="./styles/style.css">
     <link rel="stylesheet" href="./styles/project.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
-        rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
 </head>
-
 <body>
-
     <nav class="floating-nav">
         <a href="./index.html"><i class="fa-solid fa-house"></i></a>
         <a href="./about.html"><i class="fa-solid fa-user"></i></a>
@@ -25,164 +17,95 @@
         <a href="./hobbies.html"><i class="fa-solid fa-heart"></i></a>
         <a href="./roadmap.html"><i class="fa-solid fa-road"></i></a>
     </nav>
-
     <section class="page-section">
-
         <h1>Projects & Experience</h1>
-
-        <!-- PROJECT 1 -->
-      <section class="projects-section">
-    <h1>My Projects</h1>
-
-    <div class="projects-wrapper">
-
-        <!-- Project 1 -->
-        <div class="flip-card">
-            <div class="flip-inner">
-
-               
-                <div class="flip-front">
-                    <img src="./assests/images/car-project.png" alt="Fingerprint Car Security">
+        <section class="projects-section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-wrapper">
+                <div class="flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <img src="./assests/images/car-project.png" alt="Fingerprint-Based Car Security">
+                        </div>
+                        <div class="flip-back">
+                            <h2>Fingerprint-Based Car Security System</h2>
+                            <p>Designed a keyless entry and push-button ignition system using Arduino, RFID and Fingerprint Authentication.</p>
+                            <ul>
+                                <li>Dual-layer authentication</li>
+                                <li>RFID + Fingerprint Sensor</li>
+                                <li>Unauthorized access prevention</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
-
-                
-                <div class="flip-back">
-                    <h2>Fingerprint-Based Car Security System</h2>
-                    <p>Designed a keyless entry and push-button ignition system using Arduino, RFID and Fingerprint Authentication.</p>
-                    <ul>
-                        <li>Dual-layer authentication</li>
-                        <li>RFID + Fingerprint Sensor</li>
-                        <li>Unauthorized access prevention</li>
-                    </ul>
+                <div class="flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <img src="./assests/images/railway.png" alt="Railway Safety">
+                        </div>
+                        <div class="flip-back">
+                            <h2>Accident Prevention System for Railways</h2>
+                            <p>
+                                AI and IoT based monitoring system for railway safety.
+                            </p>
+                            <ul>
+                                <li>Obstacle Detection</li>
+                                <li>Real-time Alert System</li>
+                                <li>AI Monitoring</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
-
             </div>
-        </div>
-
-        <div class="flip-card">
-            <div class="flip-inner">
-
-                <div class="flip-front">
-                    <img src="./assests/images/railway.png" alt="Railway Safety System">
-                </div>
-
-                <div class="flip-back">
-                    <h2>Accident Prevention System for Railways</h2>
-                    <p>AI and IoT based monitoring system for railway safety.</p>
-                    <ul>
-                        <li>Obstacle Detection</li>
-                        <li>Real-time Alert System</li>
-                        <li>AI-based Monitoring</li>
-                    </ul>
-                </div>
-
-            </div>
-        </div>
-
-    </div>
-</section>
-        <!-- INTERNSHIP -->
+        </section>
         <section class="experience-section">
-
-            <h1 class="section-title">Internship</h1>
-
+            <h2 class="section-title">Internship</h2>
             <div class="internship-glass">
-
-                <div class="year-badge">
-                    2024
-                </div>
-
+                <div class="year-badge">2024</div>
                 <h2>Scontinent Technology Pvt. Ltd.</h2>
-
                 <h3>Trainee – Artificial Intelligence & Machine Learning</h3>
-
                 <p>
                     Worked on Machine Learning concepts including supervised learning,
-                    model training, preprocessing and Python-based frameworks.
+                    preprocessing, model training and Python frameworks.
                 </p>
-
                 <div class="skill-tags">
                     <span>Python</span>
                     <span>Machine Learning</span>
-                    <span>AI</span>
+                    <span>Artificial Intelligence</span>
                     <span>Data Preprocessing</span>
                     <span>Model Training</span>
                 </div>
-
             </div>
-
         </section>
-
-
         <section class="contact-section">
-
-            <h1 class="section-title">Let's Connect</h1>
-
-            <form class="contact-form">
-
-                <input type="text" placeholder="Your Name" required id="Name">
-
-                <input type="email" placeholder="Your Email" id="email" required>
-
-                <textarea rows="5" placeholder="Write your message here..." required></textarea>
-
-                <button id="btn" type="button">
-                    Send Message
-                </button>
-
-
-            </form>
-
+            <div class="contact-container">
+                <h2 class="section-title">Let's Connect</h2>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="Name">Full Name <span>*</span></label>
+                        <input type="text" id="Name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">
+                            Email Address <span>*</span>
+                        </label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">
+                            Message <span>*</span>
+                        </label>
+                        <textarea id="message" rows="6" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button id="btn" type="button">
+                        Send Message
+                    </button>
+                </form>
+            </div>
         </section>
-
     </section>
+    <script src="./script/project.js"></script>
 
 </body>
-<script>
-let btn = document.getElementById("btn");
 
-btn.onclick = function () {
-
-    let email = document.getElementById("email").value;
-
-    let name=document.getElementById("Name").value;
-
-    let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    if (emailRegex.test(email)) {
-
-        let success = document.createElement("div");
-
-        success.className = "success-alert";
-        success.innerHTML = `✅ Feedback Received Successfully by  ${name} !`;
-
-        document.body.appendChild(success);
-
-        setTimeout(function(){
-            success.remove();
-
-        },2000)
-
-    
-    }
-    else if (email ===""){
-        alert("Email should not be empty")
-    
-
-    } else {
-
-        alert("❌ Invalid Email Address");
-
-    }
-};
-document.querySelectorAll(".flip-card").forEach(card => {
-    card.addEventListener("click", () => {
-        card.classList.toggle("active");
-    });
-
-    card.addEventListener("mouseleave", () => {
-        card.classList.remove("active");
-    });
-});
-</script>
 </html>

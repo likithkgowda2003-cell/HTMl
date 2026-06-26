@@ -1,12 +1,14 @@
 .hero{
-    width:90%;
-    margin:auto;
-    min-height:100vh;
+    
+    min-height:100%;
     display:flex;
     align-items:center;
     justify-content:center;
-    gap:100px;
     padding-top:120px;
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    gap:60px;
 }
 
 .profile-card{
@@ -32,6 +34,10 @@
     object-fit:cover;
 }
 
+.hero-content{
+    flex:1;
+}
+
 .hero-content h1{
     font-size:90px;
     line-height:.9;
@@ -41,10 +47,22 @@
     color:#555;
 }
 
+.desc{
+    margin-top:20px;
+    font-size:18px;
+}
+
 .cards{
     display:flex;
     gap:20px;
     margin-top:40px;
+}
+
+.orange-card,
+.green-card{
+    width:260px;
+    padding:25px;
+    border-radius:20px;
 }
 
 .orange-card{
@@ -56,9 +74,65 @@
     color:#111;
 }
 
-.orange-card,
-.green-card{
-    width:260px;
-    padding:25px;
-    border-radius:20px;
+
+
+@media (max-width:900px){
+
+    .hero{
+        flex-direction:column;
+        gap:50px;
+        text-align:center;
+        padding-top:100px;
+    }
+
+    .hero-content h1{
+        font-size:60px;
+    }
+
+    .cards{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .hero{
+        width:95%;
+        gap:40px;
+        padding-top:90px;
+    }
+
+    .profile-card{
+        width:100%;
+        max-width:330px;
+        padding:25px;
+    }
+
+    .profile-img{
+        width:170px;
+        height:220px;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .desc{
+        font-size:15px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .orange-card,
+    .green-card{
+        width:100%;
+        max-width:330px;
+    }
+
 }

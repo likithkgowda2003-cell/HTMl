@@ -6,65 +6,71 @@
 }
 
 body{
-    background:#0a0a0a;
+    background:#0d0d0d;
     color:white;
-    min-height:100vh;
 }
-
-/* NAVBAR */
 
 .floating-nav{
     position:fixed;
-    top:25px;
+    top:20px;
     left:50%;
     transform:translateX(-50%);
     display:flex;
-    gap:35px;
-    padding:18px 35px;
-    background:#161616;
-    border-radius:20px;
+    gap:30px;
+    background:#181818;
+    padding:15px 30px;
+    border-radius:50px;
     z-index:1000;
-    box-shadow:0 8px 25px rgba(0,0,0,.4);
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
 }
 
 .floating-nav a{
     color:white;
     font-size:20px;
-    text-decoration:none;
     transition:.3s;
 }
 
 .floating-nav a:hover,
 .floating-nav a.active{
     color:#ff7a00;
-    transform:translateY(-3px);
 }
-
-/* ROADMAP SECTION */
 
 .roadmap-section{
     width:90%;
     max-width:1000px;
     margin:auto;
-    padding:140px 0 80px;
+    padding:130px 0 80px;
 }
 
 .roadmap-section h1{
     text-align:center;
-    font-size:55px;
-    margin-bottom:20px;
+    font-size:50px;
+    color:#ff7a00;
 }
 
 .roadmap-intro{
-    max-width:750px;
-    margin:0 auto 70px;
     text-align:center;
     color:#bdbdbd;
+    margin:20px auto 50px;
+    max-width:750px;
     line-height:1.8;
-    font-size:17px;
 }
 
-/* ROADMAP */
+.progress-container{
+    width:100%;
+    height:12px;
+    background:#222;
+    border-radius:20px;
+    margin-bottom:60px;
+}
+
+.progress-bar{
+    width:0%;
+    height:100%;
+    background:#22c55e;
+    border-radius:20px;
+    transition:.5s;
+}
 
 .roadmap{
     position:relative;
@@ -73,7 +79,7 @@ body{
 .roadmap::before{
     content:"";
     position:absolute;
-    left:40px;
+    left:38px;
     top:0;
     width:4px;
     height:100%;
@@ -82,7 +88,7 @@ body{
 
 .roadmap-step{
     display:flex;
-    gap:30px;
+    gap:25px;
     margin-bottom:40px;
     position:relative;
 }
@@ -90,22 +96,21 @@ body{
 .step-number{
     width:80px;
     height:80px;
-    min-width:80px;
-    border-radius:50%;
     background:#ff7a00;
-    color:white;
-    font-size:24px;
-    font-weight:800;
+    border-radius:50%;
     display:flex;
-    align-items:center;
     justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+    color:white;
     z-index:2;
-    box-shadow:0 0 20px rgba(255,122,0,.4);
+    box-shadow:0 0 20px rgba(255,122,0,.5);
 }
 
 .step-content{
     flex:1;
-    background:#161616;
+    background:#181818;
     padding:25px;
     border-radius:20px;
     transition:.3s;
@@ -113,14 +118,13 @@ body{
 }
 
 .step-content:hover{
-    transform:translateY(-5px);
-    border:1px solid #ff7a00;
+    transform:translateY(-6px);
+    border-color:#ff7a00;
 }
 
 .step-content h2{
     color:#ff7a00;
     margin-bottom:12px;
-    font-size:24px;
 }
 
 .step-content p{
@@ -128,31 +132,57 @@ body{
     line-height:1.8;
 }
 
-/* FUTURE GOAL */
+.complete-btn{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    background:#ff7a00;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.complete-btn:hover{
+    background:#ff9333;
+    transform:scale(1.05);
+}
+
+.roadmap-step.completed .step-content{
+    background:#173822;
+    border:2px solid #22c55e;
+}
+
+.roadmap-step.completed .step-number{
+    background:#22c55e;
+}
+
+.roadmap-step.completed .complete-btn{
+    background:#22c55e;
+}
 
 .future-goal{
     margin-top:70px;
     background:linear-gradient(135deg,#ff7a00,#ff9d45);
     padding:35px;
-    border-radius:25px;
+    border-radius:20px;
 }
 
 .future-goal h2{
     margin-bottom:15px;
-    font-size:30px;
 }
 
 .future-goal p{
-    line-height:1.9;
+    line-height:1.8;
 }
-
-/* MOBILE */
 
 @media(max-width:768px){
 
     .floating-nav{
         gap:20px;
-        padding:15px 20px;
+        padding:12px 20px;
     }
 
     .roadmap-section h1{
@@ -160,13 +190,12 @@ body{
     }
 
     .roadmap::before{
-        left:30px;
+        left:28px;
     }
 
     .step-number{
         width:60px;
         height:60px;
-        min-width:60px;
         font-size:18px;
     }
 
