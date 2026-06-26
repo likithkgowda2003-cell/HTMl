@@ -10,7 +10,6 @@ buttons.forEach((button, index) => {
         button.innerHTML = "✔ Completed";
     }
 
-    // Button Click
     button.addEventListener("click", () => {
 
         step.classList.toggle("completed");

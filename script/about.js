@@ -1,4 +1,3 @@
-
 const skills = [
     {
         icon: "fab fa-html5",
@@ -24,38 +23,43 @@ const skills = [
         icon: "fab fa-github",
         title: "GitHub",
         description: "Learned repositories, commits, branches and version control."
-    }
+    },
+    {
+        icon: "fab fa-github",
+        title: "Git-Hub 2",
+        description: "Learned repositories, commits, branches and version control."
+    },
+
 ];
 
 const container = document.getElementById("skillsContainer");
 
+if (container) {
 
-skills.forEach(skill => {
+    skills.forEach(skill => {
 
-    const card = document.createElement("div");
-    card.className = "flip-card";
+        const card = document.createElement("div");
+        card.className = "flip-card";
 
-    card.innerHTML = `
-                <div class="flip-card-inner">
-
-                    <div class="flip-card-front">
-                        <i class="${skill.icon}"></i>
-                        <h4>${skill.title}</h4>
-                    </div>
-
-                    <div class="flip-card-back">
-                        <h4>${skill.title}</h4>
-                        <p>${skill.description}</p>
-                    </div>
-
+        card.innerHTML = `
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <i class="${skill.icon}"></i>
+                    <h4>${skill.title}</h4>
                 </div>
-    `;
 
+                <div class="flip-card-back">
+                    <h4>${skill.title}</h4>
+                    <p>${skill.description}</p>
+                </div>
+            </div>
+        `;
 
-    card.addEventListener("click", () => {
-        card.classList.toggle("active");
+        card.addEventListener("click", () => {
+            card.classList.toggle("active");
+        });
+
+        container.appendChild(card);
     });
 
-    container.appendChild(card);
-
-});
+}
