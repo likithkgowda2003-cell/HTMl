@@ -24,12 +24,7 @@ const skills = [
         title: "GitHub",
         description: "Learned repositories, commits, branches and version control."
     },
-    {
-        icon: "fab fa-github",
-        title: "Git-Hub 2",
-        description: "Learned repositories, commits, branches and version control."
-    },
-
+    
 ];
 
 const container = document.getElementById("skillsContainer");
