@@ -21,15 +21,16 @@ body{
     display:flex;
     gap:15px;
 
-    padding:12px 25px;
+    padding:12px 20px;
 
-    background:rgba(255,255,255,.08);
+    background:rgba(255,255,255,0.08);
     backdrop-filter:blur(15px);
 
-    border:1px solid rgba(255,255,255,.1);
     border-radius:50px;
 
     z-index:1000;
+
+    border:1px solid rgba(255,255,255,0.1);
 }
 
 .floating-nav a{

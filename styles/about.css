@@ -6,7 +6,7 @@
 }
 
 .about-page h1{
-    font-size:3.5rem;
+    font-size:3rem;
     margin-bottom:20px;
     color:#ff7a00;
 }
@@ -24,9 +24,6 @@
     margin-bottom:35px;
 }
 
-/* =========================
-   SKILLS GRID
-========================= */
 
 .skills-icons{
     display:grid;
@@ -35,10 +32,6 @@
     max-width:1200px;
     margin:auto;
 }
-
-/* =========================
-   FLIP CARD
-========================= */
 
 .flip-card{
     height:260px;
@@ -113,10 +106,6 @@
     line-height:1.7;
 }
 
-/* =========================
-   RESUME BUTTON
-========================= */
-
 .resume-section{
     margin-top:60px;
 }
@@ -140,9 +129,6 @@
     box-shadow:0 15px 35px rgba(255,122,0,.5);
 }
 
-/* =========================
-   ANIMATIONS
-========================= */
 
 @keyframes fadeUp{
     from{
@@ -155,11 +141,19 @@
     }
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
 
 @media(max-width:768px){
+
+    .floating-nav{
+        gap:10px;
+        padding:10px 15px;
+        max-width:95%;
+    }
+
+    .floating-nav a{
+        width:40px;
+        height:40px;
+    }
 
     .about-page{
         padding:120px 20px 50px;
